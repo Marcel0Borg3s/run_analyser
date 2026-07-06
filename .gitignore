@@ -1,0 +1,17 @@
+# Ambiente
+.venv/
+__pycache__/
+*.pyc
+.env
+
+# Dados do usuário (criados em ~/.run_analyzer/)
+user_data.json
+historico.csv
+
+# IDE
+.vscode/
+.idea/
+
+# Sistema
+.DS_Store
+Thumbs.db

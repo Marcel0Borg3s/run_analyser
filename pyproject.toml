@@ -1,0 +1,26 @@
+[project]
+name = "run-analyzer"
+version = "1.0.0"
+description = "Analisador pessoal de treinos de corrida a partir de arquivos GPX"
+readme = "README.md"
+requires-python = ">=3.11"
+
+dependencies = [
+    "streamlit>=1.40",
+    "gpxpy>=1.6",
+    "folium>=0.18",
+    "plotly>=5.24",
+    "pandas>=2.2",
+    "numpy>=1.26",
+    "requests>=2.31",
+    "streamlit-folium>=0.24",
+    "pydantic>=2.0",
+    "Pillow>=10",
+    "python-dotenv>=1.0",
+]
+
+[project.scripts]
+run-analyzer = "app:main"
+
+[tool.uv]
+dev-dependencies = []
